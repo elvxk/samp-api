@@ -1,0 +1,20 @@
+{
+  "dependencies": {
+    "dotenv": "^17.2.3",
+    "express": "^5.2.1",
+    "samp-query-ts": "^1.0.0-beta.1"
+  },
+  "name": "samp-api",
+  "module": "server.js",
+  "scripts": {
+    "start": "bun run server.js"
+  },
+  "type": "module",
+  "private": true,
+  "devDependencies": {
+    "@types/bun": "latest"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  }
+}
